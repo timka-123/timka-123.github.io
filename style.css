@@ -108,6 +108,7 @@ img {
 
 .clickable { 
     cursor: pointer;
+    user-select: none;
 }
 
 .clickable:hover {
